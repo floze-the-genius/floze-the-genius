@@ -8,9 +8,9 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/upstream%20merged-264-238636?style=flat-square&logo=git&logoColor=white" alt="264 merged upstream pull requests" />
+    <img src="https://img.shields.io/badge/upstream%20merged-265-238636?style=flat-square&logo=git&logoColor=white" alt="265 merged upstream pull requests" />
     <img src="https://img.shields.io/badge/maintained%20tool%20stars-303-2f81f7?style=flat-square&logo=github&logoColor=white" alt="303 stars across maintained tools" />
-    <img src="https://img.shields.io/badge/public%20contributions%20(12mo)-939-3fb950?style=flat-square&logo=githubactions&logoColor=white" alt="939 public contributions in the last 12 months" />
+    <img src="https://img.shields.io/badge/public%20contributions%20(12mo)-940-3fb950?style=flat-square&logo=githubactions&logoColor=white" alt="940 public contributions in the last 12 months" />
   </p>
 </div>
 
@@ -79,12 +79,12 @@ My public work spans compiler/runtime behavior, Kubernetes policy validation, CL
 
 Automatically refreshed from public GitHub data. Repositories are de-duplicated so one project cannot dominate the list.
 
+- **[QuantClimate/Impulso#304](https://github.com/QuantClimate/Impulso/pull/304)** - Validate hdi_bounds probability range (2026-12-06)
 - **[SongshGeoLab/ABSESpy#163](https://github.com/SongshGeoLab/ABSESpy/pull/163)** - fix(agents): preserve string filter names (2026-11-19)
 - **[carlos-emr/carlos#3406](https://github.com/carlos-emr/carlos/pull/3406)** - fix: refresh job types through DataTables API (2026-10-26)
 - **[workato-devs/wk#104](https://github.com/workato-devs/wk/pull/104)** - fix(workspace): preserve audit log context (2026-10-16)
 - **[pavanvamsi3/copilot-lens#198](https://github.com/pavanvamsi3/copilot-lens/pull/198)** - chore: add ESLint quality gate (2026-10-13)
 - **[erorplex/claude-desktop-profiles-macos#8](https://github.com/erorplex/claude-desktop-profiles-macos/pull/8)** - Preserve working folders and Git sessions across account switches (2026-10-04)
-- **[OpenLightingProject/open-fixture-library#6033](https://github.com/OpenLightingProject/open-fixture-library/pull/6033)** - Fix broken U'King manual links (2026-09-23)
 
 ## Building now
 
