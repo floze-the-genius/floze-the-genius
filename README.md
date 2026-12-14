@@ -9,8 +9,8 @@
 
   <p>
     <img src="https://img.shields.io/badge/upstream%20merged-265-238636?style=flat-square&logo=git&logoColor=white" alt="265 merged upstream pull requests" />
-    <img src="https://img.shields.io/badge/maintained%20tool%20stars-304-2f81f7?style=flat-square&logo=github&logoColor=white" alt="304 stars across maintained tools" />
-    <img src="https://img.shields.io/badge/public%20contributions%20(12mo)-942-3fb950?style=flat-square&logo=githubactions&logoColor=white" alt="942 public contributions in the last 12 months" />
+    <img src="https://img.shields.io/badge/maintained%20tool%20stars-305-2f81f7?style=flat-square&logo=github&logoColor=white" alt="305 stars across maintained tools" />
+    <img src="https://img.shields.io/badge/public%20contributions%20(12mo)-937-3fb950?style=flat-square&logo=githubactions&logoColor=white" alt="937 public contributions in the last 12 months" />
   </p>
 </div>
 
